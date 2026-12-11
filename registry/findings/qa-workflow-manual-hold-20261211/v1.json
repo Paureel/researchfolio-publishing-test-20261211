@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "id": "qa-workflow-manual-hold-20261211",
+  "version": 1,
+  "createdAt": "2026-12-11T00:00:00Z",
+  "title": "Synthetic tile grid workflow test (manual hold)",
+  "claim": "A second orientation of each artificial grid should retain sixteen cells.",
+  "relevance": "Exercises the GitHub publishing workflow with artificial data.",
+  "context": "Generated shape-counting QA fixture. No scientific discovery is asserted.",
+  "modality": "Enumeration",
+  "type": "Hypothesis",
+  "origin": "Exploratory",
+  "state": "Published",
+  "synthetic": true,
+  "computed": false,
+  "predictionClaim": false,
+  "sources": [
+    {
+      "id": "qa-generated-tiles-a",
+      "repository": "Generated tile registry A",
+      "title": "Synthetic four-by-four tile set A",
+      "accession": "FOLIO-QA-LATTICE-A",
+      "workId": "qa-generated-tiles-a",
+      "version": "1.0",
+      "url": "https://example.org/researchfolio-publisher-demo/a",
+      "method": "Generated tile count",
+      "provenance": "Artificial fixture generated for the ResearchFolio publishing workflow test.",
+      "filesOrQuery": "Synthetic four-by-four integer tile grid. No published dataset is represented.",
+      "retrievedAt": "2026-12-11T00:00:00Z",
+      "relationship": "original",
+      "access": "public",
+      "reuse": "Artificial test fixture.",
+      "overlapNotes": "Independent generated grids with different synthetic tile identifiers.",
+      "synthetic": true
+    },
+    {
+      "id": "qa-generated-tiles-b",
+      "repository": "Generated tile registry B",
+      "title": "Synthetic four-by-four tile set B",
+      "accession": "FOLIO-QA-LATTICE-B",
+      "workId": "qa-generated-tiles-b",
+      "version": "1.0",
+      "url": "https://example.org/researchfolio-publisher-demo/b",
+      "method": "Generated tile count",
+      "provenance": "Artificial fixture generated for the ResearchFolio publishing workflow test.",
+      "filesOrQuery": "Synthetic four-by-four integer tile grid. No published dataset is represented.",
+      "retrievedAt": "2026-12-11T00:00:00Z",
+      "relationship": "original",
+      "access": "public",
+      "reuse": "Artificial test fixture.",
+      "overlapNotes": "Independent generated grids with different synthetic tile identifiers.",
+      "synthetic": true
+    }
+  ],
+  "contributors": [
+    {
+      "id": "synthetic-workflow-contributor",
+      "name": "Synthetic workflow contributor",
+      "kind": "human",
+      "roles": [
+        "Evidence review"
+      ],
+      "conflicts": "Generated test fixture only."
+    }
+  ],
+  "methods": {
+    "summary": "Count synthetic tiles per row.",
+    "selection": "Use the two artificial reference grids."
+  },
+  "evidence": "Each generated grid has four rows of four artificial tiles.",
+  "uncertainty": "Fixture only. No scientific inference.",
+  "priorWork": "Generated workflow test.",
+  "assertions": [
+    {
+      "id": "main-claim",
+      "statement": "A second orientation of each artificial grid should retain sixteen cells.",
+      "validations": [
+        {
+          "sourceId": "qa-generated-tiles-a",
+          "locator": "Reference grid, all four rows",
+          "method": "Count four tiles in each of four rows.",
+          "observation": "Every row has four artificial tiles. The grid has sixteen cells.",
+          "outcome": "supports",
+          "independence": "independent",
+          "independenceBasis": "Separate generated grid and identifier in this workflow fixture."
+        },
+        {
+          "sourceId": "qa-generated-tiles-b",
+          "locator": "Reference grid, all four rows",
+          "method": "Count four tiles in each of four rows.",
+          "observation": "Every row has four artificial tiles. The grid has sixteen cells.",
+          "outcome": "supports",
+          "independence": "independent",
+          "independenceBasis": "Separate generated grid and identifier in this workflow fixture."
+        }
+      ]
+    }
+  ],
+  "artifacts": [],
+  "targets": [],
+  "relationships": [],
+  "replicationRequested": false,
+  "field": "Mathematics"
+}
