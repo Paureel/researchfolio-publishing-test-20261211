@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 2,
+  "id": "cdx-018-organoid-blinding",
+  "version": 1,
+  "createdAt": "2026-12-10T10:00:00Z",
+  "title": "A blinded annotation is an open follow-up for the field notes",
+  "claim": "A synthetic follow-up plan identifies which morphology labels need a second reader.",
+  "relevance": "The example documents evidence, study identity and analysis choices in an oncology registry.",
+  "context": "Synthetic microscopy evidence from Pancreatic organoid field notes.",
+  "cancer": "Pancreatic cancer",
+  "modality": "Microscopy",
+  "type": "Hypothesis",
+  "origin": "Extension",
+  "state": "Published",
+  "synthetic": true,
+  "computed": false,
+  "predictionClaim": false,
+  "sources": [
+    {
+      "id": "field-notes-supplement",
+      "repository": "Field Notes Supplement",
+      "title": "Pancreatic organoid field notes",
+      "accession": "SYN-FNS-01",
+      "version": "1.0",
+      "retrievedAt": "2026-12-01T10:00:00Z",
+      "relationship": "original",
+      "access": "public",
+      "reuse": "Example data generated for CancerDex. The included fixture files may be reused.",
+      "provenance": "Artificial values and identifiers created for the demonstration. No patient or laboratory data.",
+      "filesOrQuery": "Use the input CSV identified by SHA-256 on the finding record. Files contain artificial analysis units only.",
+      "overlapNotes": "Participant overlap is unknown unless records declare the same underlying study ID.",
+      "workId": "SYN-NOTES",
+      "method": "Curated microscopy annotations",
+      "synthetic": true,
+      "url": "https://fixtures.example.org/source/field-notes-supplement/1.0"
+    },
+    {
+      "id": "fixture-check-cdx-018-organoid-blinding",
+      "title": "Independent synthetic fixture for cdx-018-organoid-blinding",
+      "accession": "QA-cdx-018-organoid-blinding",
+      "version": "1.0",
+      "workId": "QA-cdx-018-organoid-blinding",
+      "url": "https://fixtures.example.org/independent/cdx-018-organoid-blinding",
+      "repository": "Synthetic regression fixtures",
+      "provenance": "A distinct artificial comparison source for validator regression coverage.",
+      "retrievedAt": "2026-12-01T10:00:00Z",
+      "relationship": "original",
+      "access": "public",
+      "synthetic": true,
+      "overlapNotes": "Separate synthetic inputs.",
+      "reuse": "Synthetic test material.",
+      "method": "Generated comparison",
+      "filesOrQuery": "Fixture only."
+    }
+  ],
+  "contributors": [
+    {
+      "id": "tess-morgan",
+      "name": "Tess Morgan",
+      "kind": "human",
+      "roles": [
+        "Reproduction",
+        "Review"
+      ],
+      "conflicts": "Fictional contributor in the example registry."
+    }
+  ],
+  "methods": {
+    "summary": "Inspect the fixture note and its source declaration. Record the scope of any checks for a follow-up.",
+    "selection": "The artificial example was selected to illustrate the registry workflow. Each group and contrast is labeled in the retained input."
+  },
+  "evidence": "The retained note identifies the categories that a fictional second reader would classify. Agreement has yet to be measured.",
+  "uncertainty": "The dataset and result are illustrative. No biological or clinical inference is supported by this fixture.",
+  "priorWork": "The registry fixture does not establish a novelty claim. A scientific contribution would cite the relevant primary studies and systematic related-work searches here.",
+  "assertions": [
+    {
+      "id": "main-claim",
+      "statement": "A synthetic follow-up plan identifies which morphology labels need a second reader.",
+      "validations": [
+        {
+          "sourceId": "field-notes-supplement",
+          "locator": "Test fixture",
+          "method": "Compare artificial regression inputs.",
+          "observation": "Expected synthetic result used by the test.",
+          "outcome": "supports",
+          "independence": "independent",
+          "independenceBasis": "Generated as distinct regression inputs."
+        },
+        {
+          "sourceId": "fixture-check-cdx-018-organoid-blinding",
+          "locator": "Test fixture",
+          "method": "Compare artificial regression inputs.",
+          "observation": "Expected synthetic result used by the test.",
+          "outcome": "supports",
+          "independence": "independent",
+          "independenceBasis": "Generated as distinct regression inputs."
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "cdx-018-organoid-blinding-notes.txt",
+      "role": "source",
+      "sha256": "a2295459d9ab805d0eb6d7a98f33b99612d8a14d9059ef1f03bd45a84ccdeb6f",
+      "mediaType": "text/plain",
+      "sharing": "public",
+      "description": "Illustrative evidence and interpretation notes."
+    }
+  ],
+  "targets": [],
+  "relationships": [
+    {
+      "type": "extends",
+      "findingId": "cdx-006-organoid-notes",
+      "version": 1,
+      "assertionId": "main-claim",
+      "note": "Specifies a second-reader check for ambiguous annotation labels."
+    }
+  ],
+  "replicationRequested": true,
+  "figure": {
+    "style": "network",
+    "title": "Annotation workflow",
+    "caption": "Schematic view of the synthetic evidence record."
+  },
+  "field": "Cancer research"
+}

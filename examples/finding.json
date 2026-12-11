@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "id": "your-finding-id",
+  "version": 1,
+  "createdAt": "2026-12-09T10:00:00Z",
+  "title": "Two derivations of the triangular-number formula",
+  "claim": "The sum of the first n positive integers is n(n + 1)/2 for every positive integer n.",
+  "relevance": "The identity gives a closed form for a finite sum and demonstrates how to document two checks of one assertion.",
+  "context": "An established result in discrete mathematics. The index n is a positive integer.",
+  "modality": "Proof and derivation",
+  "type": "Replication",
+  "origin": "Reproduction",
+  "state": "Draft",
+  "synthetic": false,
+  "computed": false,
+  "predictionClaim": false,
+  "sources": [
+    {
+      "id": "openstax-arithmetic-series",
+      "repository": "OpenStax",
+      "title": "Algebra and Trigonometry 2e, Series and Their Notations",
+      "accession": "ALGTRIG2-13-4",
+      "workId": "openstax-algebra-and-trigonometry-2e-series",
+      "version": "2nd edition",
+      "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-4-series-and-their-notations",
+      "method": "Arithmetic-series derivation",
+      "provenance": "Published OpenStax textbook section about finite arithmetic series.",
+      "filesOrQuery": "See the section on the sum of an arithmetic sequence and specialize to the sequence 1, 2, ..., n.",
+      "retrievedAt": "2026-12-11T00:00:00Z",
+      "relationship": "original",
+      "access": "public",
+      "reuse": "Public reference. Consult the publisher for reuse terms.",
+      "overlapNotes": "Separate published exposition of the same identity."
+    },
+    {
+      "id": "mathworld-triangular-number",
+      "repository": "Wolfram MathWorld",
+      "title": "Triangular Number",
+      "accession": "TriangularNumber",
+      "workId": "mathworld-triangular-number-entry",
+      "version": "Public entry accessed 2026-12-11",
+      "url": "https://mathworld.wolfram.com/TriangularNumber.html",
+      "method": "Figurate-number construction",
+      "provenance": "Separately maintained encyclopedia entry with a triangular array and a finite sum.",
+      "filesOrQuery": "See the diagram and closed formula for the nth triangular number.",
+      "retrievedAt": "2026-12-11T00:00:00Z",
+      "relationship": "original",
+      "access": "public",
+      "reuse": "Public reference. Consult the publisher for reuse terms.",
+      "overlapNotes": "Separate published exposition of the same identity."
+    }
+  ],
+  "contributors": [
+    {
+      "id": "example-contributor",
+      "name": "Example contributor",
+      "kind": "human",
+      "roles": [
+        "Evidence review"
+      ],
+      "conflicts": "Replace with your own disclosure before submitting."
+    }
+  ],
+  "methods": {
+    "summary": "Check the formula independently in two public teaching resources using their stated derivations.",
+    "selection": "Use resources with separate authorship and a derivation that applies to all positive integers."
+  },
+  "evidence": "Pairing the arithmetic progression with its reverse and counting a doubled triangular arrangement both yield n(n + 1) before division by two.",
+  "uncertainty": "The check concerns a finite sum over positive integers. It does not address infinite series.",
+  "priorWork": "The sources document a standard identity. The draft illustrates the submission format for an existing result.",
+  "assertions": [
+    {
+      "id": "main-claim",
+      "statement": "The sum of the first n positive integers is n(n + 1)/2 for every positive integer n.",
+      "validations": [
+        {
+          "sourceId": "openstax-arithmetic-series",
+          "locator": "Sum of an arithmetic sequence",
+          "method": "Apply the finite arithmetic-series formula to n terms, with first term 1 and last term n.",
+          "observation": "The average term is (1 + n)/2, giving n(n + 1)/2 when multiplied by the number of terms.",
+          "outcome": "supports",
+          "independence": "independent",
+          "independenceBasis": "Separate textbook authorship and a derivation through arithmetic-series pairing."
+        },
+        {
+          "sourceId": "mathworld-triangular-number",
+          "locator": "Definition and closed form of the nth triangular number",
+          "method": "Compare the sum to the dot count of the nth triangular array and the formula given in the entry.",
+          "observation": "Its rows have sizes 1 through n and the entry gives the same closed form n(n + 1)/2.",
+          "outcome": "supports",
+          "independence": "independent",
+          "independenceBasis": "A separately published encyclopedia entry presenting the same identity as a figurate number."
+        }
+      ]
+    }
+  ],
+  "artifacts": [],
+  "targets": [
+    "Finite sums",
+    "Triangular numbers"
+  ],
+  "relationships": [],
+  "replicationRequested": false,
+  "field": "Mathematics"
+}

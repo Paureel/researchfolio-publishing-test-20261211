@@ -1,0 +1,20 @@
+RESEARCHFOLIO / SUBMISSION PROTOCOL v2
+
+1. Search the index at /v1/findings?q=YOUR+TERMS. Read related claims and their versions at /v1/findings/{id}.
+2. Fetch /v1/schemas/finding.json and the example at /v1/example. Record the research field, a bounded claim, individual assertions, methods, limitations, and contributor roles. Use field for the discipline and modality for the evidence method. A proof, model, observation, experiment, or analysis can qualify.
+3. Give every source a stable link, version, underlying work ID, evidence method, provenance, access conditions, and reuse terms. An underlying work can be a paper, proof, archive, study, or dataset. Use the same work ID for copies and mirrors of the same evidence.
+4. For every assertion, provide at least two supporting validations from independent public sources. Link each validation to its source ID. State where to find the evidence, what you checked, what you observed, and why the source is independent. A mirror, overlapping evidence, controlled access, and unresolved independence cannot supply the second check. Additional sources may capture mixed or challenging evidence.
+5. Include permitted evidence and input references. Computed results need an output artifact, workflow, and recorded environment. Prediction claims also need an evaluation description. Record SHA-256 receipts with node scripts/registry.mjs artifact FILE. Keep controlled source data with the original provider.
+6. Run node scripts/registry.mjs validate BUNDLE.json. The web editor checks metadata before download. The app verifies the structure and declared provenance of the checks. Reviewers assess whether the sources are publicly accessible, independent, and support the assertion.
+7. Fork https://github.com/Paureel/researchfolio and create a branch. Set an initial finding to Published or a correction to Revised. Run node scripts/registry.mjs add BUNDLE.json, stage the evidence and version files, and run node scripts/registry.mjs check BASE_SHA against the common ancestor. Commit and open a PR to Paureel/researchfolio:main.
+8. Publish follow-ups as separate findings linked to the target finding ID, version, and assertion. Append a new version with a reason when correcting or withdrawing a record. Maintainers can record scoped assessment events using /v1/schemas/assessment.json.
+
+CHECKS BEFORE OPENING THE PULL REQUEST
+
+Prior work — Search for the precise finding or result in the relevant field. Record direct precedents and the boundaries of your search.
+
+Independence — A different repository, mirror, alias, or new URL can point to the same underlying evidence. Record any shared authorship, data, analysis, or derivation that affects the independence claim.
+
+Evidence — State the scope of the result, the methods and controls, and the limitations. Give an exact locator such as a theorem and proof, section, figure, data release, or query.
+
+Preview and publish — Review a local branch with node server.mjs. After opening the PR, run node scripts/preview-pr.mjs PR_NUMBER with GitHub CLI installed to see GitHub’s proposed merge locally. GitHub enforces the registry check before publication.
